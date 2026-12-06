@@ -1,0 +1,6 @@
+{
+  "name": "Ler Brincando — Alfabetização Infantil para Mães",
+  "description": "120 atividades imprimíveis para ajudar seu filho a aprender a ler e escrever brincando, 15 minutos por dia. R$ 29,90, pagamento único.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
